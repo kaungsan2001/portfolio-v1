@@ -1,0 +1,57 @@
+{
+  "projects": [
+    {
+      "id": "blog-platform",
+      "title": "InkLines",
+      "description": "A modern full-stack blog app built with JavaScript, supporting authentication, CRUD operations, and a scalable back-end with a responsive UI.",
+      "features": [
+        "User authentication",
+        "Create, edit, delete, and publish blog posts",
+        "Comment system",
+        "Search and filter functionality",
+        "Responsive design for desktop and mobile",
+        "Admin dashboard for content and user management"
+      ],
+      "techStack": [
+        "Typescript",
+        "React",
+        "React-router",
+        "Tanstack Query",
+        "Zod",
+        "Shadcn-ui",
+        "Tailwind",
+        "Express",
+        "Redis",
+        "Better-Auth",
+        "PostgreSQL"
+      ],
+      "image": "/project-images/inkLines.png",
+      "link": "https://blog-frontend-rho-nine.vercel.app/",
+      "github": "https://github.com/kaungsan2001/blog-frontend.git"
+    },
+    {
+      "id": "movie-finder-app",
+      "title": "Movie Finder App",
+      "description": "A movie finder app for discovering movies by using TMDB API.",
+      "features": [
+        "Search movies",
+        "Filter movies by category",
+        "Filter movies by genre",
+        "View movie details",
+        "View movie cast and crew",
+        "View movie ratings"
+      ],
+      "techStack": [
+        "Typescript",
+        "React",
+        "React-router",
+        "Tanstack Query",
+        "MUI",
+        "TMDB API"
+      ],
+      "image": "/project-images/movie-finder-app.png",
+      "link": "https://movies-finder-flax.vercel.app",
+      "github": "https://github.com/kaungsan2001/Movies-Finder.git"
+    }
+  ]
+}
