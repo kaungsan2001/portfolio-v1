@@ -13,7 +13,7 @@ const ContactMeSection = () => {
       .sendForm(
         import.meta.env.VITE_EMAIL_JS_SERVICE_ID,
         import.meta.env.VITE_EMAIL_JS_TEMPLATE_ID,
-        form.current,
+        form.current as unknown as HTMLFormElement,
         {
           publicKey: import.meta.env.VITE_EMAIL_JS_PUBLIC_KEY,
         },
@@ -21,9 +21,9 @@ const ContactMeSection = () => {
       .then(
         () => {
           toast.success("Email sent successfully");
-          form.current?.reset();
+          (form.current as unknown as HTMLFormElement)?.reset();
         },
-        (error) => {
+        () => {
           toast.error("Failed to send email");
         },
       );
