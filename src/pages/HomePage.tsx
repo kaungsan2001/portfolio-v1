@@ -5,10 +5,9 @@ import ContactMeSection from "@/components/web/ContactMeSection";
 import ProjectsSection from "@/components/web/ProjectsSection";
 import AboutMeSection from "@/components/web/AboutMeSection";
 import Footer from "@/components/web/Footer";
-
 const HomePage = () => {
   return (
-    <div>
+    <div className="">
       <main className="w-full max-w-4xl mx-auto px-5 pt-15">
         <Header />
 
